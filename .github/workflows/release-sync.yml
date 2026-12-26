@@ -7,6 +7,7 @@ on:
       - 'cathc-idle-zh.user.js'
       - 'tools/scriptcat-content.md'
       - 'tools/scriptcat-sync.mjs'
+      - '.github/workflows/release-sync.yml'
   workflow_dispatch:
 
 concurrency:
