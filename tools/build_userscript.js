@@ -215,7 +215,7 @@ const header = `// ==UserScript==
 // ==/UserScript==
 
 `;
-const bundle = header + engine;
+const bundle = (header + engine).replace(/\r\n/g, '\n');
 const target = path.join(ROOT, '卡塞尔放置-简中汉化.user.js');
 const release = path.join(ROOT, 'cathc-idle-zh.user.js');
 fs.writeFileSync(target, bundle, 'utf8');
