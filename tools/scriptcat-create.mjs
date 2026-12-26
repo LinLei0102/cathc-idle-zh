@@ -30,7 +30,7 @@ const redact = s => String(s).replace(/sc_pat_[A-Za-z0-9_-]+/g, '[redacted]');
 
 const code = fs.readFileSync(SCRIPT_PATH, 'utf8');
 const content = fs.readFileSync(CONTENT_PATH, 'utf8');
-const version = (/^\/\/ @version\s+(\d+\.\d+\.\d+)/m.exec(code) || [])[1];
+const version = (/^\/\/ @version\s+(\d+(?:\.\d+)+)/m.exec(code) || [])[1];
 if (!version) { console.error('[scriptcat-create] 找不到 @version'); process.exit(1); }
 
 const fd = new FormData();

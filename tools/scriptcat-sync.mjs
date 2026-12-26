@@ -13,7 +13,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SCRIPT_PATH = process.env.SCRIPT_PATH || path.join(root, 'cathc-idle-zh.user.js');
 const CONTENT_PATH = process.env.CONTENT_PATH || path.join(root, 'tools', 'scriptcat-content.md');
 const API = 'https://scriptcat.org/api/v2';
-const ID = process.env.SCRIPT_CAT_ID || '__SCRIPT_CAT_ID__';
+const ID = process.env.SCRIPT_CAT_ID || '9873';
 
 function readKeyFromSkill() {
   const doc = path.join(os.homedir(), '.workbuddy', 'skills', 'game-localization', 'references', 'scriptcat-publish.md');
@@ -39,7 +39,7 @@ if (!/^\d+$/.test(ID)) {
   process.exit(1);
 }
 const code = fs.readFileSync(SCRIPT_PATH, 'utf8');
-const version = (/^\/\/ @version\s+(\d+\.\d+\.\d+)/m.exec(code) || [])[1];
+const version = (/^\/\/ @version\s+(\d+(?:\.\d+)+)/m.exec(code) || [])[1];
 if (!version) { console.error('[scriptcat-sync] 成品脚本找不到 @version'); process.exit(1); }
 
 const redact = (s) => String(s).replace(/sc_pat_[A-Za-z0-9_-]+/g, '[redacted]');

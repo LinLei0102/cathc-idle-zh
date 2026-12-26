@@ -4,7 +4,7 @@
 
 - 当前版本：**0.3.8.49**（13,948 条译文 + 60 条动态模板 + 272 项装备词缀组合规则 + 20 条相对时间规则）
 - GitHub：<https://github.com/LinLei0102/cathc-idle-zh>
-- 脚本猫（ScriptCat）：待创建后补链接
+- 脚本猫（ScriptCat）：<https://scriptcat.org/zh-CN/script-show-page/9873>（脚本 ID `9873`）
 - 直链安装：<https://raw.githubusercontent.com/LinLei0102/cathc-idle-zh/main/cathc-idle-zh.user.js>
 
 ## 安装与使用
