@@ -6,7 +6,7 @@
 - 游戏原名 / 确定中文译名：**CathcIdle → 卡塞尔放置**（取自世界观中的「卡塞尔十字军 The Cathcel Crusade」，音意结合；游戏内第三方平台 Discord/Reddit/Google 保留原文）
 - 上游地址：https://www.cathc-idle.com/ （Nuxt SPA，Vercel，buildId `dd9ce507-d05c-439e-a6ff-79bfbf78d7fe`；全量镜像抓取日期 2026-12-26）
 - 选定路线：**O 运行时覆盖层（油猴脚本）**。理由：无上游源码与构建链，bundle 带 hash 且随时更新；用户明确要求走油猴脚本汉化层。原版无语言系统（主 bundle 中 `locale` 仅来自 `toLocaleString`）。
-- 产物路径：`cathc-idle-zh.user.js` 与 `卡塞尔放置-简中汉化.user.js`（两份内容一致，MD5 __PENDING__，1,101,363 字节，单文件自包含，零外部请求）
+- 产物路径：`cathc-idle-zh.user.js` 与 `卡塞尔放置-简中汉化.user.js`（两份内容一致，MD5 `636c1d022f3b9ba951f409d622464248`，1,101,363 字节，单文件自包含，零外部请求）
 - 残局存档路径：**不适用**（理由见下方「规范例外」）
 - 原版备份路径与 MD5：`site/` + `MIRROR.md5`（984 个文件，185,132,034 字节，0 失败）
 - GitHub 仓库地址：未发布（用户本次仅要求本地提取与汉化）
