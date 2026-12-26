@@ -24,8 +24,12 @@ jobs:
       - name: Syntax check
         run: node --check cathc-idle-zh.user.js && node --check tools/scriptcat-sync.mjs
       - name: Sync to ScriptCat
-        if: ${{ secrets.SCRIPT_CAT_KEY != '' }}
         env:
           SCRIPT_CAT_KEY: ${{ secrets.SCRIPT_CAT_KEY }}
           SCRIPT_CAT_CHANGELOG: '同步上游仓库版本'
-        run: node tools/scriptcat-sync.mjs
+        run: |
+          if [ -n "$SCRIPT_CAT_KEY" ]; then
+            node tools/scriptcat-sync.mjs
+          else
+            echo "SCRIPT_CAT_KEY 未配置，跳过同步"
+          fi
