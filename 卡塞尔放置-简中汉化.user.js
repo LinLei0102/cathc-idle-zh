@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         卡塞尔放置（CathcIdle）简体中文汉化
 // @namespace    https://www.cathc-idle.com/
-// @version      0.3.8.50
+// @version      0.3.8.51
 // @description  卡塞尔放置全量简体中文覆盖层：设置面板内中英切换，Alt+L 切换语言，Alt+R 重扫界面，不修改游戏存档与逻辑。
 // @author       WorkBuddy 汉化组
 // @homepageURL  https://github.com/LinLei0102/cathc-idle-zh
@@ -10,7 +10,7 @@
 // @downloadURL  https://github.com/LinLei0102/cathc-idle-zh/raw/main/cathc-idle-zh.user.js
 // @match        https://www.cathc-idle.com/*
 // @match        https://cathc-idle.com/*
-// @icon         https://www.cathc-idle.com/favicon.png
+// @icon         https://raw.githubusercontent.com/LinLei0102/cathc-idle-zh/main/assets/favicon.png
 // @grant        GM_registerMenuCommand
 // @run-at       document-start
 // @license      MIT
@@ -24,7 +24,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '0.3.8.50';
+  const VERSION = '0.3.8.51';
   const LANG_KEY = 'cathc_zh_lang';
   const LANG = (function () {
     try { return localStorage.getItem(LANG_KEY) === 'en' ? 'en' : 'zh'; }

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         卡塞尔放置 - 漏翻提取器
 // @namespace    https://www.cathc-idle.com/
-// @version      0.3.8.50
+// @version      0.3.8.51
 // @description  扫描卡塞尔放置当前界面残留英文，便于反馈给汉化维护者
 // @author       WorkBuddy 汉化组
 // @match        https://www.cathc-idle.com/*

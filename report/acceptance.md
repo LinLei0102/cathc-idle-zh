@@ -2,11 +2,11 @@
 
 ## 基本信息
 
-- 日期 / 版本：2026-12-27 / 汉化脚本 `0.3.8.50`（对应上游 `0.3.8`）
+- 日期 / 版本：2026-12-27 / 汉化脚本 `0.3.8.51`（对应上游 `0.3.8`）
 - 游戏原名 / 确定中文译名：**CathcIdle → 卡塞尔放置**（取自世界观中的「卡塞尔十字军 The Cathcel Crusade」，音意结合；游戏内第三方平台 Discord/Reddit/Google 保留原文）
 - 上游地址：https://www.cathc-idle.com/ （Nuxt SPA，Vercel，buildId `dd9ce507-d05c-439e-a6ff-79bfbf78d7fe`；全量镜像抓取日期 2026-12-26）
 - 选定路线：**O 运行时覆盖层（油猴脚本）**。理由：无上游源码与构建链，bundle 带 hash 且随时更新；用户明确要求走油猴脚本汉化层。原版无语言系统（主 bundle 中 `locale` 仅来自 `toLocaleString`）。
-- 产物路径：`cathc-idle-zh.user.js` 与 `卡塞尔放置-简中汉化.user.js`（两份内容一致，MD5 `636c1d022f3b9ba951f409d622464248`，1,101,363 字节，单文件自包含，零外部请求）
+- 产物路径：`cathc-idle-zh.user.js` 与 `卡塞尔放置-简中汉化.user.js`（两份内容一致，MD5 `530a1479a190170ebabb8eb79aa35491`，1,101,363 字节，单文件自包含，零外部请求）
 - 残局存档路径：**不适用**（理由见下方「规范例外」）
 - 原版备份路径与 MD5：`site/` + `MIRROR.md5`（984 个文件，185,132,034 字节，0 失败）
 - GitHub 仓库地址：未发布（用户本次仅要求本地提取与汉化）
@@ -41,7 +41,7 @@
 
 - 新增 `@homepageURL` / `@supportURL` / `@updateURL` / `@downloadURL`（指向 `https://github.com/LinLei0102/cathc-idle-zh/raw/main/cathc-idle-zh.user.js`），并同时产出 ASCII 发布文件名 `cathc-idle-zh.user.js` 与中文本地文件名，两份字节完全一致。
 - 整理入库范围：`.gitignore` 排除 `site/`、`build/`、`dict/in/`、`dict/out/`、`node_modules/`、`.workbuddy/`、`*.miora` 与大体量中间审计产物；验收报告中的用户邮箱/账号名/随机 token 全部脱敏；新增 MIT `LICENSE`、`tools/scriptcat-sync.mjs`、`tools/scriptcat-content.md` 与 `.github/workflows/release-sync.yml`。
-- 版本递增至 `0.3.8.50`，静态校验半英半中 0、占位符不一致 0，`node --check` 通过。
+- 版本递增至 `0.3.8.51`，静态校验半英半中 0、占位符不一致 0，`node --check` 通过。
 
 ## 富文本空槽位与未入词典 keyword 容错（2026-12-27 第四十五轮）
 

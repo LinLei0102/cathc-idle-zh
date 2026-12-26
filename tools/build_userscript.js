@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const VERSION = '0.3.8.50';
+const VERSION = '0.3.8.51';
 
 const zh = JSON.parse(fs.readFileSync(path.join(ROOT, 'dict/zh.json'), 'utf8'));
 const manual = JSON.parse(fs.readFileSync(path.join(ROOT, 'dict/manual.json'), 'utf8'));
@@ -208,7 +208,7 @@ const header = `// ==UserScript==
 // @downloadURL  ${RAW}
 // @match        https://www.cathc-idle.com/*
 // @match        https://cathc-idle.com/*
-// @icon         https://www.cathc-idle.com/favicon.png
+// @icon         https://raw.githubusercontent.com/LinLei0102/cathc-idle-zh/main/assets/favicon.png
 // @grant        GM_registerMenuCommand
 // @run-at       document-start
 // @license      MIT
