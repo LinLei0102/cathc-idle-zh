@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const VERSION = '0.3.8.49';
+const VERSION = '0.3.8.50';
 
 const zh = JSON.parse(fs.readFileSync(path.join(ROOT, 'dict/zh.json'), 'utf8'));
 const manual = JSON.parse(fs.readFileSync(path.join(ROOT, 'dict/manual.json'), 'utf8'));
