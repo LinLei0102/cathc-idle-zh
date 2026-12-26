@@ -1,0 +1,14 @@
+{
+  "Dark spectral atrophy draining inner essence. Reduces Maximum Mana by 15% and slows MP5.": "暗影幽灵萎缩耗竭内在精华。最大法力降低 15%，并减缓每 5 秒法力回复。",
+  "Each source adds that percent of Maximum Health to HP5 every 5 seconds.": "每项来源每 5 秒按该百分比将最大生命计入每 5 秒生命回复。",
+  "Fixed HP5, MP5 and similar stat calculations incorrectly flooring values to 0.": "修复了每 5 秒生命、每 5 秒法力及类似属性计算将数值错误向下取整为 0 的问题。",
+  "Reduced baseline **HP5** and starter undershirt **HP5**.": "下调基础 **每 5 秒生命回复** 与初始内衬 **每 5 秒生命回复**。",
+  "HP5 of Max HP": "按最大生命计算的每 5 秒生命回复",
+  "Defensive passive nodes (Regeneration, Prince of Darkness) now grant this percent sustain instead of flat HP5.": "防御类被动节点（再生、暗影王子）现改为按百分比提供续航，而非固定每 5 秒生命回复。",
+  "Health Regeneration (HP5) is now accounted for in Effective Health Pool (EHP) calculations.": "生命回复（每 5 秒生命）现在计入有效生命池的计算。",
+  "Fixed enemy secondary stats (Expertise, HP5, Thorns) and elite buffs not applying correctly in combat.": "修复了敌人次级属性（熟练度、每 5 秒生命、荆棘）与精英增益在战斗中未正确生效的问题。",
+  "Health Regen (HP5)": "生命回复（每 5 秒生命）",
+  "Town Stables discount (Lv.": "城镇马厩折扣（等级",
+  "Up to Lv": "最高至等级",
+  "Knight (Lv. 1) · Abilegard High-Meadows · The Meadows": "骑士（等级 1）· 阿比加德高地草甸 · 草甸"
+}

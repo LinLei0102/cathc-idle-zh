@@ -1,0 +1,31 @@
+name: Sync ScriptCat
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cathc-idle-zh.user.js'
+      - 'tools/scriptcat-content.md'
+      - 'tools/scriptcat-sync.mjs'
+  workflow_dispatch:
+
+concurrency:
+  group: scriptcat-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax check
+        run: node --check cathc-idle-zh.user.js && node --check tools/scriptcat-sync.mjs
+      - name: Sync to ScriptCat
+        if: ${{ secrets.SCRIPT_CAT_KEY != '' }}
+        env:
+          SCRIPT_CAT_KEY: ${{ secrets.SCRIPT_CAT_KEY }}
+          SCRIPT_CAT_CHANGELOG: '同步上游仓库版本'
+        run: node tools/scriptcat-sync.mjs

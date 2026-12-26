@@ -1,0 +1,116 @@
+{
+  "en": {
+    "labelCount": 5,
+    "labels": [
+      {
+        "txt": "Dex",
+        "x": 458,
+        "y": 460,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "Int",
+        "x": 544,
+        "y": 460,
+        "w": 29,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "Wis",
+        "x": 627,
+        "y": 460,
+        "w": 31,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "Con",
+        "x": 709,
+        "y": 460,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "Cha",
+        "x": 794,
+        "y": 460,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      }
+    ],
+    "bodyTextNodes": 272,
+    "errors": []
+  },
+  "zh": {
+    "labelCount": 5,
+    "labels": [
+      {
+        "txt": "敏捷",
+        "x": 458,
+        "y": 444,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "智力",
+        "x": 542,
+        "y": 444,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "感知",
+        "x": 626,
+        "y": 444,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "体质",
+        "x": 710,
+        "y": 444,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      },
+      {
+        "txt": "魅力",
+        "x": 794,
+        "y": 444,
+        "w": 33,
+        "h": 20,
+        "parentTag": "DIV",
+        "parentChildCount": 2,
+        "parentTextNodes": 0
+      }
+    ],
+    "bodyTextNodes": 272,
+    "errors": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": "0.3.8.48",
+  "dictSize": 13948,
+  "candidates": 17550,
+  "covered": 12777,
+  "halfTranslated": 0,
+  "missing": 4773,
+  "coverage": 72.8
+}

@@ -1,0 +1,14 @@
+node_modules/
+site/
+build/
+report/screenshots/
+dict/in/
+dict/out/
+package-lock.json
+*.log
+*.miora
+.DS_Store
+.workbuddy/
+# 中间审计产物（体大、可复跑生成）
+report/effective_dict.json
+report/consistency.json

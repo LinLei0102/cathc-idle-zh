@@ -1,0 +1,18 @@
+{
+  "Added over 20 New NPC/Enemies to the game and almost every enemy has now uniques skills and archetypes, making combat even more interesting and challenging to work around!": "新增 20 余种 NPC／敌人，几乎所有敌人如今都拥有独特技能与原型，让战斗更富趣味也更具挑战！",
+  "Chapel Recovery": "礼拜堂恢复",
+  "Improved Tooltip UI: Clean, with standardized positioning and new Background.": "改进提示框界面：更简洁，统一定位并更换全新背景。",
+  "Level-gated complex early-game features (e.g. Canonical Hours, auto-repeat, death risk, and live DPS/gold metrics) to Level 15 to ease new player onboarding.": "将复杂的前期功能（如正典时辰、自动重复、死亡风险与实时每秒伤害／金币指标）门槛设为 15 级，以缓和新手上手难度。",
+  "Profession System: ": "技艺系统：",
+  "Standardized & introduced new hybrid scaling weapons: Wrath (Str/Wis), Phase (Int/Dex), and Crossbow (Str/Dex).": "规范化并新增混合属性缩放武器：怒火（力量／感知）、相位（智力／敏捷）与弩（力量／敏捷）。",
+  "Trader item stocks have been adapted to match this new distribution.": "商人货品库存已相应调整以匹配新的分布。",
+  "less baseHitBonus from -3 to -5": "将基础命中加值从 -3 下调至 -5",
+  "Added \"new\" HELL and NIGHTMARE quests with new rewards.": "新增「地狱」与「噩梦」任务及全新奖励。",
+  "Added new NPC, Trader, Weekly & Daily quests with unique item rewards": "新增 NPC、商人、每周与每日任务，并提供独特物品奖励",
+  "Crafting Materials": "锻造材料",
+  "Essence": "精粹",
+  "2H Autoattacks are rolling this value twice.": "双手自动攻击会掷此值两次。",
+  "2H": "双手",
+  "Autoattacks are rolling this value twice.": "自动攻击会掷此值两次。",
+  "Renamed all occurrences of \"Resist\" to \"Resisted\" across mechanics and floating combat text.": "将机制与浮动战斗文字中所有「抵抗」统一更名为「已抵抗」。"
+}

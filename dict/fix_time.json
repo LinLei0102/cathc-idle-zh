@@ -1,0 +1,9 @@
+{
+  "Last Sync: ": "上次同步：",
+  "Expired": "已过期",
+  "now": "刚刚",
+  "Never": "从未",
+  "recently": "最近",
+  "m remaining)": " 分钟剩余)",
+  "s ago (must wait 10s between writes).": " 秒前（两次写入之间需等待 10 秒）。"
+}

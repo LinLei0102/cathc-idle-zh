@@ -1,0 +1,147 @@
+{
+  "creation": {
+    "bad": [],
+    "allCount": 71,
+    "title": "卡塞尔放置",
+    "api": {
+      "version": "0.3.8.48",
+      "lang": "zh",
+      "dictSize": 13948,
+      "bootAt": "interactive"
+    }
+  },
+  "afterDialogs": {
+    "bad": [],
+    "allCount": 52,
+    "title": "卡塞尔放置",
+    "api": {
+      "version": "0.3.8.48",
+      "lang": "zh",
+      "dictSize": 13948,
+      "bootAt": "interactive"
+    }
+  },
+  "intro": {
+    "bad": [],
+    "allCount": 98,
+    "title": "卡塞尔放置",
+    "api": {
+      "version": "0.3.8.48",
+      "lang": "zh",
+      "dictSize": 13948,
+      "bootAt": "interactive"
+    }
+  },
+  "main": {
+    "bad": [],
+    "allCount": 86,
+    "title": "卡塞尔放置",
+    "api": {
+      "version": "0.3.8.48",
+      "lang": "zh",
+      "dictSize": 13948,
+      "bootAt": "interactive"
+    }
+  },
+  "settings": {
+    "bad": [
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+    ],
+    "allCount": 119,
+    "title": "卡塞尔放置",
+    "api": {
+      "version": "0.3.8.48",
+      "lang": "zh",
+      "dictSize": 13948,
+      "bootAt": "interactive"
+    },
+    "langSwitchInjected": true
+  },
+  "english": {
+    "bad": [
+      "CathcIdle",
+      "Loading...",
+      "CathcIdle is a free, grounded low-magic dark-fantasy browser idle RPG. Create a character, battle enemies, and craft gear — play immediately with no sign-in required, or optionally",
+      "Privacy Policy",
+      "New Story Quest",
+      "Main Story: Meadows Guardian",
+      "Dismiss",
+      "Collapse",
+      "CathcIdle",
+      "Hero",
+      "Knight",
+      "Backpack",
+      "Season 3",
+      "Report",
+      "Abilegard High-Meadows",
+      "Act 1 • The Meadows",
+      "Boss",
+      "Hero",
+      "AC",
+      "/ 117 HP",
+      "/ 25 MP",
+      "Lvl 5",
+      "Mastery",
+      "The Meadows",
+      "ELITE",
+      "Minions",
+      "Adventure",
+      "Camp",
+      "Loot",
+      "Collect",
+      "Notification Log",
+      "Clear",
+      "New Story Quest",
+      "Main Story: Meadows Guardian",
+      "Showing up to 50 logs",
+      "Event Log",
+      "All",
+      "Pause",
+      "[aria-label] Loading...",
+      "[alt] CathcIdle Seal",
+      "[title] Dismiss",
+      "[alt] CathcIdle Seal",
+      "[aria-label] View Season Details & Schedule",
+      "[aria-label] Open Chronicles of Abilegard",
+      "[aria-label] Open Event Log"
+    ],
+    "allCount": 89,
+    "title": "CathcIdle",
+    "api": {
+      "version": "0.3.8.48",
+      "lang": "en",
+      "dictSize": 13948,
+      "bootAt": "interactive"
+    },
+    "cjkCount": 0
+  },
+  "errors": [
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: SyntaxError: Unexpected end of JSON input",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Firebase: Error signing in FirebaseError: Firebase: Error (auth/network-request-failed).\n    at b3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:745763)\n    at h3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:745078)\n    at j3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:751630)\n    at async M3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:751720)\n    at async kbe (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:787633)\n    at async AI.login (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:62:3829)\n    at async Promise.all (index 0)\n    at async QXe (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:61:584276)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: SyntaxError: Unexpected end of JSON input",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "CONSOLE: Firebase: Error signing in FirebaseError: Firebase: Error (auth/network-request-failed).\n    at b3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:745763)\n    at h3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:745078)\n    at j3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:751630)\n    at async M3 (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:751720)\n    at async kbe (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:27:787633)\n    at async AI.login (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:62:3829)\n    at async Proxy.fe (https://www.cathc-idle.com/_nuxt/DIwPoFIJ.js:63:16731)",
+    "CONSOLE: SyntaxError: Unexpected end of JSON input"
+  ]
+}

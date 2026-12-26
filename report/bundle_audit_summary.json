@@ -1,0 +1,117 @@
+{
+  "total_missing": 4910,
+  "display_key_missing": 38,
+  "prose_missing": 83,
+  "display_key_breakdown": [
+    [
+      "name",
+      26
+    ],
+    [
+      "label",
+      7
+    ],
+    [
+      "placeholder",
+      1
+    ],
+    [
+      "text",
+      1
+    ],
+    [
+      "description",
+      1
+    ],
+    [
+      "detail",
+      1
+    ],
+    [
+      "content",
+      1
+    ]
+  ],
+  "display_key_samples": [
+    "e.g. vVuy50FcgZNwWpWVz1a3mv8pHcV2",
+    "Fixed offlineProgressModal to have a scrollbar so it is not overflowing.",
+    "Visualizes EntityCard anchors projected into stage FloatingTextLayer space",
+    "SD% (SpellDamageStat)",
+    "AD% (AttackDamageStat)",
+    "Chop - Chop",
+    "does not match L/M/H/U budget",
+    "Preview fallback '",
+    "Using Fallback",
+    "AA WD/s (1 / APS)",
+    "WrapContainer",
+    "AsyncComponentWrapper",
+    "BaseTransition",
+    "ChromeColorPicker",
+    "ClientOnly",
+    "ColorPicker",
+    "FkColorPicker",
+    "GradientColorPicker",
+    "NuxtIcon",
+    "NuxtIconCss",
+    "NuxtIconSvg",
+    "PORTRAIT_FILTERS entry",
+    "TransitionGroup",
+    "UI SFX",
+    "Util",
+    "twitter:image",
+    "logos:discord-icon",
+    "logos:pinia",
+    "logos:reddit-icon",
+    "logos:vueuse",
+    "nuxt:deferred-prefetch",
+    "nuxt:global-components",
+    "nuxt:head",
+    "nuxt:router",
+    "twitter:card",
+    "twitter:description",
+    "twitter:title",
+    "twitter:url"
+  ],
+  "prose_samples": [
+    "e.g. vVuy50FcgZNwWpWVz1a3mv8pHcV2",
+    "Fixed offlineProgressModal to have a scrollbar so it is not overflowing.",
+    "mockUserToken must contain 'sub' or 'user_id' field!",
+    "The client has already been terminated.",
+    "() can only appear at the top level of your update data`):e.createError(`",
+    "), which is not supported. It will be treated as a reference in the current database (",
+    "). Paths must not be empty, begin with",
+    "). Paths must not be empty, begin with '.', end with '.', or contain '..'",
+    "). Paths must not contain",
+    "). Paths must not contain '~', '*', '/', '[', or ']'",
+    "© 2021 Denis Pushkarev (zloirock.ru)",
+    "A new Bank tab to convert currencies.",
+    "A new Bank tab to park gold for interest.",
+    "Added preloading for Tailwind color classes to guarantee dynamic UI colors render correctly.",
+    "addEventListener and attachEvent are unavailable.",
+    "Backend didn't respond within 10 seconds.",
+    "Buffering proxy detected and switch to long-polling!",
+    "Config fetch cache check. Cache age millis:",
+    "Config fetch cache check. Cache unpopulated.",
+    "Config was fetched, but no params changed.",
+    "Connection failed 1 times. Most recent error:",
+    "Could not process request. Application offline.",
+    "Direct Est + honest DoT (authored tick × duration) + heal packages. DoT ticks never inject 1.0 WD identity.",
+    "Document fields cannot begin and end with \"__\"",
+    "does not match expected instance.Did you pass a reference from a different Auth SDK?",
+    "EventHandler.handleEvent not implemented",
+    "Exception connecting to real-time RC backend. Retrying the connection...:",
+    "Fetched template version is the same as SDK's current version. Retrying fetch.",
+    "getToken aborted due to token change.",
+    "Great, no buffering proxy detected. Bytes received:",
+    "Mastery`:`Skill Level`,description:l?`Grants +3 Skill Level and",
+    "Need to provide options, when not being deployed to hosting via source.",
+    "Officially launched **Season 3**, running until at least **March 2027**.",
+    "Paper kit hit ÷ cycle. Not live tooltip dice, not Est (WD vs AA).",
+    "Real-time connection was closed due to an exception.",
+    "responseType must be empty for \"streamBinaryChunks\" mode responses.",
+    "Restarting streams for network reachability change.",
+    "Returning static value for key \"",
+    "Running in emulator mode. Do not use with production credentials.",
+    "s. Max allowed increase for this time window was +"
+  ]
+}

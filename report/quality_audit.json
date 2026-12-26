@@ -1,0 +1,885 @@
+{
+ "shard_conflicts": 0,
+ "conflict_samples": [],
+ "kept_suspect": 931,
+ "suspect_samples": [
+  ",\"custom-signal-max-allowed-signals\":",
+  ",\"fetch-client-network\":",
+  ",\"fetch-client-parse\":",
+  ",\"indexed-db-unavailable\":",
+  ",\"registration-api-key\":",
+  ",\"registration-app-id\":",
+  ",\"registration-project-id\":",
+  ",\"teleport-target\":n.teleportTarget,\"body-class\":",
+  ",\"update-message-invalid\":",
+  ",\"update-not-fetched\":",
+  "--float-miss-rotate",
+  "--loot-drop-unwrap-ms",
+  "--nav-item-height",
+  "--sidebar-nav-offset",
+  "--tier-color-lighter",
+  "--toast-tuck-ms",
+  "--tooltip-highlight-glow",
+  "--zone-name-duration-ms",
+  "--zone-total-ms",
+  "-webkit-mask-image",
+  "-webkit-mask-repeat",
+  "-webkit-mask-size",
+  "1H Axe Attack",
+  "1H Axe Hit",
+  "1H Axe chop impact",
+  "1H Axe haft grip & blade heft",
+  "1H Battleaxe chop whoosh",
+  "1H Instrument Attack",
+  "1H Instrument Hit",
+  "1H Mace Attack",
+  "1H Mace Hit",
+  "1H Mace blunt iron thud & strap",
+  "1H Mace blunt strike impact",
+  "1H Mace blunt swing",
+  "1H Sword Attack",
+  "1H Sword Hit",
+  "1H Sword blade draw metallic slide",
+  "1H Sword swing whoosh",
+  "2H Greataxe Attack",
+  "2H Greataxe Hit",
+  "2H Greataxe cleave impact",
+  "2H Greataxe heavy chop",
+  "2H Greataxe heavy wood & iron heft",
+  "2H Greatsword Attack",
+  "2H Greatsword Hit",
+  "2H Greatsword heavy steel unsheathe",
+  "2H Greatsword heavy swing",
+  "2H Instrument Attack",
+  "2H Instrument Hit",
+  "2H Warhammer Attack",
+  "2H Warhammer Hit",
+  "2H Warhammer crushing heavy clank",
+  "2H Warhammer crushing impact",
+  "2H Warhammer crushing whoosh",
+  "::-webkit-scrollbar-button",
+  "::-webkit-scrollbar-corner",
+  "::-webkit-scrollbar-thumb",
+  "::-webkit-scrollbar-track",
+  "::-webkit-scrollbar-track-piece",
+  "Base item template not found.",
+  "Can't call method on",
+  "Can't convert object to primitive value",
+  "Caught error parsing JWT payload as JSON",
+  "Chrome, Edge, Brave, or any Chromium-based browser",
+  "Crimson Text, Georgia, serif",
+  "Current live ENTITY_RANK_CONFIGS values from entities.ts.",
+  "Exceed the acceptable array length",
+  "Fixed offlineProgressModal to have a scrollbar so it is not overflowing.",
+  "Game-Icons.net",
+  "INTERNAL ASSERTION FAILED:",
+  "Kit AT",
+  "Kit CD",
+  "Kit dmg",
+  "Level rate limit exceeded: Gained +",
+  "Maximum allowed index exceeded",
+  "Maximum allowed length exceeded",
+  "Need to provide options, when not being deployed to hosting via source.",
+  "Negative gold value: Attempted to set gold to",
+  "No event mappings for Node",
+  "OfflineCombatService: Node not found",
+  "One extra comma",
+  "PORTRAIT_FILTERS entry",
+  "Preview fallback '",
+  "Raw CSS filter",
+  "SD extra-flat",
+  "Skills DPS Audit context is missing",
+  "Sound Not in Registry",
+  "Stat definition missing.",
+  "Sync Conflict Detected",
+  "Target is not iterable",
+  "There were multiple attempts to register component",
+  "Using Fallback",
+  "Wrong reader.result type",
+  "______background-clip--text",
+  "__core-js_shared__",
+  "ac-badge-size",
+  "ac-shield-rim-",
+  "ac-tooltip-data",
+  "account-exists-with-different-credential",
+  "act-boss-handin",
+  "act-unlock-state-resolved",
+  "action-fx-busy",
+  "action-icon-color-class",
+  "action-type-stats",
+  "active-enchant-rarity",
+  "active-icon-class",
+  "active-indicator-class",
+  "active-mount-rarity",
+  "active-portrait-id",
+  "active-set-id",
+  "active-slot-index",
+  "active-stat-rows",
+  "active-status-label",
+  "active-sub-armour",
+  "active-sub-consumable",
+  "active-tab-icon-class",
+  "active-tab-index",
+  "active-tab-indicator-class",
+  "active-targeting-mode",
+  "active-tree-id"
+ ],
+ "half_translated": 32,
+ "half_samples": [
+  [
+   "\". Make sure it is defined on a TavernRankDef.",
+   "\". 请确保它已在 TavernRankDef 中定义。"
+  ],
+  [
+   "(EUR3 multi-region).",
+   "（EUR3，多地区）。"
+  ],
+  [
+   ". Aligning seasonId to",
+   ". 将 seasonId 对齐至"
+  ],
+  [
+   ":page_with_curl:  **Patch Notes",
+   ":page_with_curl:  **更新日志"
+  ],
+  [
+   "ActDrop System & Difficulty Item Scaling",
+   "ActDrop 系统与难度物品缩放"
+  ],
+  [
+   "Added preloading for Tailwind color classes to guarantee dynamic UI colors render correctly.",
+   "新增 Tailwind 颜色类预加载，确保动态界面配色正确渲染。"
+  ],
+  [
+   "Adventure Event decisions now feature Ability checks against Difficulty Class (DC) targets to determine narrative outcomes and rewards.",
+   "冒险事件的抉择现引入针对难度等级（DC）的能力检定，以决定剧情走向与奖励。"
+  ],
+  [
+   "Authentic in-game EntityCard with portrait ring, dungeon texture & HP bar",
+   "还原游戏内 EntityCard，含头像光环、地下城纹理与 HP 条"
+  ],
+  [
+   "Improved interface scaling and responsiveness for large monitors (resolutions above 1920x1080px).",
+   "改进大屏显示器的界面缩放与自适应（分辨率高于 1920x1080px）。"
+  ],
+  [
+   "Nested Tooltips: you can now hold ALT and hover over tooltip content to make more tooltips appear - TOOLTIP-CEPTION.",
+   "嵌套提示框：现在可按住 Alt 键并悬停在提示框内容上，唤出更多提示框——提示框套提示框。"
+  ],
+  [
+   "Passive Tree Synergy Navigation: Quickly jump between linked synergy nodes using Ctrl + Click.",
+   "被动天赋树协同导航：使用 Ctrl + 点击可在相连的协同节点间快速跳转。"
+  ],
+  [
+   "Patch 0.3.7f introduces the real-time Event Log drawer, guided Town, Profession, and Dungeon quest chains with direct Talent and Class Point rewards, rebalanced Dungeon levels and cooldowns, refreshed Skillbook and Quest visuals, toggleable ALT tooltip locking, and Skill DPS calculation fixes.",
+   "0.3.7f 补丁引入实时事件日志抽屉、附带天赋点与职业点直接奖励的城镇／专长／地下城引导任务链、重新平衡的地下城等级与冷却、焕新的技能书与任务视觉、可开关的 Alt 键提示框锁定，以及技能 DPS 计算修复。"
+  ],
+  [
+   "Reverted an unintended darker background override on **BaseTooltip** headers.",
+   "撤销了 **BaseTooltip** 顶栏上意外的深色背景覆盖。"
+  ],
+  [
+   "Shift + Right-Click (or tap \"Socket\" on mobile) on any socketed gear piece to open the field socketing window anywhere.",
+   "按住 Shift + 右键（或在移动端点按「镶嵌」）任意带槽装备，即可在任意位置打开野外镶嵌窗口。"
+  ],
+  [
+   "Shift Key Item Comparison & Inventory Polish",
+   "Shift 键物品对比与背包优化"
+  ],
+  [
+   "Shift Prefix → Suffix",
+   "Shift 前缀 → 后缀"
+  ],
+  [
+   "Shift Suffix → Prefix",
+   "Shift 后缀 → 前缀"
+  ],
+  [
+   "Skill Level capacity (SL",
+   "技能等级容量（SL"
+  ],
+  [
+   "Skill WD/s",
+   "技能 WD/s"
+  ],
+  [
+   "Skill flat as WD",
+   "技能固定值按 WD 计"
+  ]
+ ],
+ "weird_patterns": 23,
+ "weird_samples": [
+  [
+   "\" combat encounter is now live on the combat stage.",
+   " 战斗遭遇现已在战斗舞台上进行。"
+  ],
+  [
+   "\" contains illegal characters (whitespace or \"/\")",
+   " 含有非法字符（空白或 \"/\"）\""
+  ],
+  [
+   "\" is not registered in the audit registry.",
+   " 未在审计注册表中登记。"
+  ],
+  [
+   "\" was unequipped because it is no longer compatible with your loadout.",
+   " 已卸下，因为它与你的当前配装不再兼容。"
+  ],
+  [
+   ", all gained experience accumulates as",
+   "，所有获得的经验累积为"
+  ],
+  [
+   ", thou hast unearthed an Ancient Amber!",
+   "，你发掘出了一块远古琥珀！"
+  ],
+  [
+   ". Lost if profession is unlearned.",
+   "。若遗忘该专长则失去。"
+  ],
+  [
+   ". Mount Travel Speed is added",
+   "。坐骑行进速度将累加"
+  ],
+  [
+   ". Please check if any content blockers are enabled and try again.",
+   "。请检查是否启用了内容拦截工具，然后重试。"
+  ],
+  [
+   ". Restore your original account instead of starting over?",
+   "。要恢复原账号，而非重新开始吗？"
+  ],
+  [
+   ". Switching mounts replaces your current one immediately.",
+   "。更换坐骑会立即替换当前坐骑。"
+  ],
+  [
+   ". The infrastructure used for database and storage operations is located on",
+   "。用于数据库与存储操作的基础设施位于"
+  ],
+  [
+   ". This item is now permanently Soul-Bound.",
+   "。此物品现已永久灵魂绑定。"
+  ],
+  [
+   ". Thou wilt lose access to all specialized recipes.",
+   "。你将失去所有专精配方的使用权。"
+  ],
+  [
+   ". Triggering seasonal wipe.",
+   "。正在触发赛季清档。"
+  ],
+  [
+   ". Unlock it in the",
+   "。在"
+  ],
+  [
+   ". Wiping active slot.",
+   "。正在清空当前槽位。"
+  ],
+  [
+   ". You are entering an",
+   "。你正踏入一处"
+  ],
+  [
+   ": boss missing after ranking",
+   "：排名后首领缺失"
+  ],
+  [
+   ": missing boss enemy id",
+   "：缺少首领敌人 ID"
+  ],
+  [
+   ": missing enemy id at roster index",
+   "：名册索引处缺少敌人 ID"
+  ],
+  [
+   ": unprogressed Level 1 character cannot overwrite cloud slot.",
+   "：未推进的 1 级角色无法覆盖云端槽位。"
+  ],
+  [
+   ":page_with_curl:  **Patch Notes",
+   ":page_with_curl:  **更新日志"
+  ]
+ ],
+ "term_variants": {
+  "Tradllway": [
+   [
+    "城门主管特拉",
+    5
+   ],
+   [
+    "特拉德韦城门",
+    3
+   ],
+   [
+    "金币",
+    2
+   ],
+   [
+    "十字黑纹的城",
+    1
+   ],
+   [
+    "门钥匙",
+    1
+   ],
+   [
+    "沉重如守夜人",
+    1
+   ],
+   [
+    "的誓言",
+    1
+   ],
+   [
+    "王冠之地敌人",
+    1
+   ]
+  ],
+  "Abileslum": [
+   [
+    "加冕的鼠王端",
+    1
+   ],
+   [
+    "坐于垃圾与白",
+    1
+   ],
+   [
+    "骨之上",
+    1
+   ],
+   [
+    "阿比斯勒姆油",
+    1
+   ],
+   [
+    "腻的暗渠回应",
+    1
+   ],
+   [
+    "着它的尖啸",
+    1
+   ],
+   [
+    "来自阿比斯勒",
+    1
+   ],
+   [
+    "姆的可疑布条",
+    1
+   ]
+  ],
+  "Vitriol": [
+   [
+    "金币",
+    3
+   ],
+   [
+    "锻造材料",
+    3
+   ],
+   [
+    "恩宠",
+    2
+   ],
+   [
+    "破裂的炼金蓄",
+    1
+   ],
+   [
+    "水池让走廊漫",
+    1
+   ],
+   [
+    "成一片冒泡冒",
+    1
+   ],
+   [
+    "烟的翠绿矾油",
+    1
+   ],
+   [
+    "城镇中心新增",
+    1
+   ]
+  ],
+  "Lord Edvard": [
+   [
+    "爱德华",
+    3
+   ],
+   [
+    "莫拉领主",
+    2
+   ],
+   [
+    "埃德瓦德勋爵",
+    1
+   ],
+   [
+    "曾拿走",
+    1
+   ],
+   [
+    "通过银行与交",
+    1
+   ],
+   [
+    "易所精通",
+    1
+   ],
+   [
+    "莫拉领主的交",
+    1
+   ],
+   [
+    "易所柜台已开",
+    1
+   ]
+  ],
+  "Edvard Mora": [
+   [
+    "爱德华",
+    4
+   ],
+   [
+    "莫拉领主",
+    2
+   ],
+   [
+    "通过银行与交",
+    1
+   ],
+   [
+    "易所精通",
+    1
+   ],
+   [
+    "莫拉领主的交",
+    1
+   ],
+   [
+    "易所柜台已开",
+    1
+   ],
+   [
+    "将多余金币投",
+    1
+   ],
+   [
+    "入商队贸易远",
+    1
+   ]
+  ],
+  "Fenwulf": [
+   [
+    "大芬伍尔夫",
+    3
+   ],
+   [
+    "精英与首领掉",
+    3
+   ],
+   [
+    "落几率更高",
+    3
+   ],
+   [
+    "芬伍尔夫野林",
+    2
+   ],
+   [
+    "敌人的稀有掉",
+    2
+   ],
+   [
+    "芬伍尔夫骨坑",
+    2
+   ],
+   [
+    "芬伍尔夫戴骨",
+    1
+   ],
+   [
+    "冠的回响",
+    1
+   ]
+  ],
+  "Syvillas": [
+   [
+    "重铸为槽位",
+    2
+   ],
+   [
+    "腐化物品无法",
+    1
+   ],
+   [
+    "在野外打孔",
+    1
+   ],
+   [
+    "请将物品放上",
+    1
+   ],
+   [
+    "西维拉斯的工",
+    1
+   ],
+   [
+    "作台并支付恩",
+    1
+   ],
+   [
+    "宠以嵌入宝石",
+    1
+   ],
+   [
+    "每个插槽占用",
+    1
+   ]
+  ],
+  "Cathcel": [
+   [
+    "卡塞尔神盾",
+    1
+   ],
+   [
+    "卡塞尔墓园",
+    1
+   ],
+   [
+    "卡塞尔墓园钥",
+    1
+   ],
+   [
+    "卡塞尔墓园锁",
+    1
+   ],
+   [
+    "卡塞尔头盔",
+    1
+   ],
+   [
+    "卡塞尔轻盔",
+    1
+   ],
+   [
+    "卡塞尔的首任",
+    1
+   ],
+   [
+    "司墓人",
+    1
+   ]
+  ],
+  "Keth Arliden": [
+   [
+    "凯斯",
+    3
+   ],
+   [
+    "阿利登",
+    2
+   ],
+   [
+    "营技艺与冒险",
+    2
+   ],
+   [
+    "技巧",
+    2
+   ],
+   [
+    "阿利登学习通",
+    2
+   ],
+   [
+    "用冒险技能与",
+    2
+   ],
+   [
+    "实用技巧",
+    2
+   ],
+   [
+    "向凯斯",
+    2
+   ]
+  ],
+  "Mistwood": [
+   [
+    "人的稀有掉落",
+    3
+   ],
+   [
+    "精英与首领掉",
+    3
+   ],
+   [
+    "雾木微光中敌",
+    2
+   ],
+   [
+    "落率更高",
+    2
+   ],
+   [
+    "一套精工开锁",
+    1
+   ],
+   [
+    "工具",
+    1
+   ],
+   [
+    "登记于雾木暗",
+    1
+   ],
+   [
+    "影名下",
+    1
+   ]
+  ],
+  "Renown": [
+   [
+    "消耗",
+    3
+   ],
+   [
+    "等级",
+    2
+   ],
+   [
+    "声望等级",
+    2
+   ],
+   [
+    "等级与声望经",
+    2
+   ],
+   [
+    "祖尔甘的附魔",
+    2
+   ],
+   [
+    "服务",
+    2
+   ],
+   [
+    "荣光角逐之地",
+    1
+   ],
+   [
+    "可向其他勇士",
+    1
+   ]
+  ],
+  "Buttons": [
+   [
+    "金币",
+    2
+   ],
+   [
+    "并将",
+    2
+   ],
+   [
+    "来自裂隙彼端",
+    1
+   ],
+   [
+    "的神秘存在",
+    1
+   ],
+   [
+    "他只收受最强",
+    1
+   ],
+   [
+    "敌人身上的纽",
+    1
+   ],
+   [
+    "战利品",
+    1
+   ],
+   [
+    "窗口的",
+    1
+   ]
+  ],
+  "Profession": [
+   [
+    "专长",
+    8
+   ],
+   [
+    "专长经验",
+    4
+   ],
+   [
+    "专长效率",
+    3
+   ],
+   [
+    "任意手艺达到",
+    3
+   ],
+   [
+    "阶级",
+    3
+   ],
+   [
+    "任一专长达到",
+    3
+   ],
+   [
+    "系统",
+    2
+   ],
+   [
+    "进度",
+    2
+   ]
+  ],
+  "Keystone": [
+   [
+    "神话",
+    4
+   ],
+   [
+    "核心天赋",
+    2
+   ],
+   [
+    "升级点",
+    2
+   ],
+   [
+    "基石",
+    2
+   ],
+   [
+    "晋升特许状",
+    2
+   ],
+   [
+    "新增",
+    1
+   ],
+   [
+    "还击",
+    1
+   ],
+   [
+    "招架攻击时立",
+    1
+   ]
+  ],
+  "Glyph": [
+   [
+    "守护符文",
+    2
+   ],
+   [
+    "一枚八边形雕",
+    1
+   ],
+   [
+    "提供伤害",
+    1
+   ],
+   [
+    "速度",
+    1
+   ],
+   [
+    "冷却缩减或异",
+    1
+   ],
+   [
+    "常状态几率等",
+    1
+   ],
+   [
+    "数值加成",
+    1
+   ],
+   [
+    "禁制符文",
+    1
+   ]
+  ],
+  "Charter": [
+   [
+    "特许精通",
+    8
+   ],
+   [
+    "城镇与特许状",
+    5
+   ],
+   [
+    "特许状精通",
+    4
+   ],
+   [
+    "晋升特许状",
+    3
+   ],
+   [
+    "新增",
+    2
+   ],
+   [
+    "执达吏特许状",
+    2
+   ],
+   [
+    "工人晋升",
+    2
+   ],
+   [
+    "于酒馆研习",
+    2
+   ]
+  ],
+  "Amber": [
+   [
+    "琥珀",
+    6
+   ],
+   [
+    "成功",
+    4
+   ],
+   [
+    "消耗",
+    3
+   ],
+   [
+    "远古琥珀",
+    2
+   ],
+   [
+    "淬炼",
+    2
+   ],
+   [
+    "琥珀色",
+    2
+   ],
+   [
+    "你发掘出了一",
+    1
+   ],
+   [
+    "块远古琥珀",
+    1
+   ]
+  ]
+ }
+}
